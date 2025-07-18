@@ -150,8 +150,18 @@ const UpdateProfile: React.FC<Props> = ({ setIsUpdate }) => {
                   }
                   id="ProfilePhoto"
                   accept="image/jpeg, image/png"
-                  className="bg-gray-50 border border-gray-300 text-gray-900 rounded-lg focus:ring-primary-600 focus:border-primary-600 block w-full p-2.5  dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                  className="bg-gray-50 border border-gray-300 text-gray-900 rounded-lg focus:ring-primary-600 focus:border-primary-600 block w-full p-2.5  dark:focus:ring-blue-500 dark:focus:border-blue-500 file:mr-4 file:py-2 file:px-4 file:rounded file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100 cursor-pointer"
                 />
+                {profilePic && (
+                  <div className="">
+                    <span>Preview :</span>
+                    <img
+                      src={URL.createObjectURL(profilePic)}
+                      alt="Group Preview"
+                      className="mt-2 size-20 rounded-full object-cover border mx-auto"
+                    />
+                  </div>
+                )}
               </div>
 
               <button
