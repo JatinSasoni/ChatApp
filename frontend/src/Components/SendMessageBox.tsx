@@ -1,7 +1,7 @@
 import React, { useCallback, useState, type ChangeEvent } from "react";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../Store/store";
-import { useFetchAndSend } from "../Hooks/fetchAndSendMessage";
+import { useFetchAndSend } from "../Hooks/useFetchAndSendMessage";
 import { TfiGallery } from "react-icons/tfi";
 
 type Props = {
